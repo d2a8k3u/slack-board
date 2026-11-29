@@ -9,7 +9,7 @@
   "scripts": {
     "check": "tsc -p tsconfig.json && biome check --error-on-warnings . && npm test",
     "fix": "biome check --write .",
-    "test": "node --test core/*.test.ts server/*.test.ts web/*.test.js",
+    "test": "node --test core/*.test.ts server/*.test.ts web/*.test.js docs/*.test.ts",
     "typecheck": "tsc -p tsconfig.json",
     "validate": "claude plugin validate .",
     "vendor": "rm -rf web/vendor/typoseek && mkdir -p web/vendor/typoseek && cp node_modules/typoseek/dist/*.mjs node_modules/typoseek/LICENSE web/vendor/typoseek/"
