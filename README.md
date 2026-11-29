@@ -1,6 +1,13 @@
 # Slack Board
 
-Every Slack message waiting for you, on one board in Claude Code. Write a rough note in any language, Claude turns it into a reply in your voice, and nothing reaches Slack or Jira until you approve it.
+![A Slack thread asks whether a fix is ready for review; a rough note in Czech becomes Claude's English draft with a ticket move and a reaction, and the reply goes out only after Approve and send](docs/images/banner.gif)
+
+[![CI status](https://github.com/d2a8k3u/slack-board/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/d2a8k3u/slack-board/actions/workflows/ci.yml)
+[![latest release](https://img.shields.io/github/v/release/d2a8k3u/slack-board)](https://github.com/d2a8k3u/slack-board/releases/latest)
+[![license](https://img.shields.io/github/license/d2a8k3u/slack-board)](LICENSE)
+[![Node.js 24 or newer](https://img.shields.io/badge/node-%E2%89%A524-blue)](#requirements)
+
+Every Slack message waiting for you, on one board in Claude Code. Write a rough note in any language, Claude turns it into a reply in your voice, and nothing reaches Slack or Jira until you approve it. It is built for people who work in Claude Code, answer Slack and Jira all day, and want drafts they approve rather than a bot that answers for them.
 
 ![The board in dark mode: cards for every conversation waiting for you with priority badges, search, filters, grouping and sorting](docs/images/board-dark.png)
 
