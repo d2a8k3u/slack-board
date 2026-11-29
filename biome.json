@@ -7,7 +7,15 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["core/**", "server/**", "hooks/**", "web/**", "!web/vendor", "!node_modules"]
+    "includes": [
+      "core/**",
+      "server/**",
+      "hooks/**",
+      "web/**",
+      "docs/*.ts",
+      "!web/vendor",
+      "!node_modules"
+    ]
   },
   "formatter": {
     "enabled": true,

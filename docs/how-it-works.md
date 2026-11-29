@@ -35,6 +35,8 @@ The database lives in the plugin's data folder under `~/.claude/plugins/data/`. 
 
 The board page listens on 127.0.0.1 only. Every API request needs a random secret that `/board` puts in the link and the page keeps in the tab's session storage. Requests with another host name or from another site are refused, which blocks other web pages and DNS rebinding from reaching the board. Nothing is sent to Slack, Jira or any other connector without your click on the exact text, reaction or steps shown.
 
+The board page loads its fonts from Google Fonts (`fonts.googleapis.com`, `fonts.gstatic.com`). That is the board's only request outside your machine and your connectors, and it carries no messages.
+
 ## Limits
 
 - The board syncs only while a Claude Code session is open.
