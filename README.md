@@ -36,15 +36,17 @@ The small talk at the bottom can wait until lunch.
 
 ## Install
 
-Add the construct marketplace and install the plugin from it:
+Add the `d2a8k3u-construct` marketplace and install the plugin from it:
 
 ```bash
-claude plugin marketplace add d2a8k3u/construct
+claude plugin marketplace add d2a8k3u/claude-marketplace
 ```
 
 ```bash
-claude plugin install slack-board@construct
+claude plugin install slack-board@d2a8k3u-construct
 ```
+
+If you added the marketplace when it was called `construct`, Claude Code keeps that name: do not add it again, and install `slack-board@construct`.
 
 Restart Claude Code, then run `/board` in any session. The board opens in your browser and fills after the first sync, about 5 seconds after Claude Code starts.
 
