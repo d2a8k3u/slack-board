@@ -164,7 +164,12 @@ const startBoard = async (
   return { clock, finished, connectorCalls, registered, spawned, statuses, ingested };
 };
 
-const NO_USAGE = { input_tokens: 0, output_tokens: 0 };
+const NO_USAGE = {
+  input_tokens: 0,
+  output_tokens: 0,
+  cache_read_input_tokens: 0,
+  cache_creation_input_tokens: 0,
+};
 const DRAFT = { summary: "Reply", steps: [{ type: "slack_reply", text: "It is done." }] };
 const DRAFT_REQUEST = { id: 13, kind: "propose", input: { text: "say it is done" }, card: CARD };
 const RETRY_WAITS_MS = 20_000;
@@ -320,7 +325,7 @@ test("refuses a draft that drops a mention the note picked", STYLE, async ($, on
     value: {
       isAnswered: true,
       text: JSON.stringify(draft),
-      usage: { input_tokens: 0, output_tokens: 0 },
+      usage: NO_USAGE,
     },
   }));
 
