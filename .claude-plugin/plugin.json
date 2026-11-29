@@ -1,11 +1,25 @@
 {
   "name": "slack-board",
-  "version": "0.4.3",
+  "version": "1.0.0",
   "description": "Board of Slack messages for you: drafts replies in your tone of voice and sends them after your approval",
   "author": {
-    "name": "David Kulhanek"
+    "name": "David Kulhanek",
+    "url": "https://github.com/d2a8k3u"
   },
+  "homepage": "https://github.com/d2a8k3u/slack-board",
+  "repository": "https://github.com/d2a8k3u/slack-board",
   "license": "MIT",
+  "keywords": [
+    "slack",
+    "jira",
+    "inbox",
+    "reply-drafts",
+    "tone-of-voice",
+    "approval",
+    "notifications",
+    "claude-code",
+    "mcp"
+  ],
   "mcpServers": {
     "board": {
       "command": "node",

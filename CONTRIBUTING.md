@@ -44,8 +44,4 @@ Commit `package.json`, `package-lock.json` and `web/vendor/typoseek/` together. 
 
 ## Report an issue
 
-Open an issue with:
-
-- what you expected and what happened
-- steps to reproduce, without real Slack messages, Jira data or tokens
-- Node.js version, Claude Code version and OS
+Open an issue with the [bug report form](https://github.com/d2a8k3u/slack-board/issues/new?template=bug_report.yml). Use made-up messages, tickets and tokens, never real ones. Ask questions in [Discussions](https://github.com/d2a8k3u/slack-board/discussions/categories/q-a), and report a vulnerability privately as [SECURITY.md](SECURITY.md) describes.

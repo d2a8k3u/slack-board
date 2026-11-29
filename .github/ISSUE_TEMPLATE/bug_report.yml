@@ -1,0 +1,46 @@
+name: Bug report
+description: The board, a sync, a draft or a send does something wrong, shows an error or crashes.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      description: The release you installed, or `version` in `.claude-plugin/plugin.json` of your copy.
+    validations:
+      required: true
+  - type: dropdown
+    id: slack
+    attributes:
+      label: Slack connection
+      options:
+        - claude.ai Slack connector
+        - Official Slack plugin (slack@claude-plugins-official)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Claude Code version, Node.js version and OS
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: What you did on the board and in Slack. Use made-up messages, tickets and tokens, never real ones.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What the board showed, with the error text from the card or the notification.
+    validations:
+      required: true

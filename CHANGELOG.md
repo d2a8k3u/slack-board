@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0
+
+- The marketplace is now called `d2a8k3u-construct`. New installs run `claude plugin marketplace add d2a8k3u/claude-marketplace` and `claude plugin install slack-board@d2a8k3u-construct`. If you added it as `construct`, keep using that name and do not add it again.
+- The docs say which data reaches Claude, and that the board page loads its fonts from Google Fonts.
+- Report a vulnerability privately as [SECURITY.md](SECURITY.md) describes. Bugs and ideas go through the issue forms, questions to Discussions.
+
 ## 0.4.3
 
 - When Claude's API is rate limited, overloaded or does not respond, a draft, ranking or ticket summary tries twice more, 5 and 15 seconds later. When it still fails, the error names what the API said, such as `Claude did not answer: overloaded (HTTP 529)`, instead of `Claude did not answer (api-error)`.
