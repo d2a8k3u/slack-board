@@ -36,6 +36,22 @@ The small talk at the bottom can wait until lunch.
 - Typo-tolerant search across people, channels, messages and tickets, filters, grouping into sections, tiles or list, light and dark theme.
 - Mentions people and links channels when you type `@` or `#` in a reply. Mentions in messages show as names; click one to start a message to that person.
 
+Drafts, rankings, ticket summaries and prompts run on the Claude account Claude Code is signed in with, so the messages and tickets they use reach Claude. The board, its database and your settings stay on your machine; [How it works](docs/how-it-works.md) lists what is stored.
+
+## Compared with Slack AI, the Slack connector and Nolario
+
+| | slack-board | Slack AI | Slack connector on its own | Nolario |
+|---|---|---|---|---|
+| What lands in front of you | DMs, mentions and replies in your threads, every 5 minutes while Claude Code is open, ranked Decision, Action, Info or Small talk | channel and thread summaries and daily recaps; a Today view with AI priorities was announced as a beta in May 2026 | what you ask Claude to search or read; no triage | Gmail, Slack, Teams and Outlook in one feed, ranked by importance |
+| Replies in your voice | Claude drafts from your rough note, in your style or tone-of-voice file | Slackbot drafts and refines tone, per Slack's blog | Claude drafts when you ask; your own style is not mentioned in the docs | drafts "match your writing style", per Nolario |
+| Before anything is sent | nothing reaches Slack or Jira until you click the exact text, reaction or steps | Slack advises reviewing drafts; no approval step is described | not described in the Slack or Claude docs | "Nothing is sent until you approve it", per Nolario |
+| Jira next to the message | status, assignee and priority, plus Jira steps you approve | not described | only if you also connect Atlassian and ask | not listed; it names Asana, ClickUp, Notion and Microsoft To Do |
+| Who reads message content | the Claude account Claude Code is signed in with; board and database on your machine | models in Slack's own cloud, per Slack | Slack's MCP server and the Claude account you connect | Nolario's servers in the USA and its model providers: Anthropic, OpenAI, Google, Mistral and Groq |
+| Languages | a note in any language, the reply in the conversation's language | AI results in your chosen language; translation on Business+ | not described | not described |
+| Cost | free and MIT; needs Claude Code on Pro or higher and Slack connected | AI features on paid Slack plans, which ones depends on the plan | the claude.ai connector is listed for Team and Enterprise; the official Slack plugin installs in Claude Code | from €29 a month |
+
+Checked on 2026-11-30 against [Slack AI](https://slack.com/features/ai), Slack's [guide to AI features](https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack), its [blog on AI drafting](https://slack.com/blog/productivity/ai-message-writer) and [Today announcement](https://api.slack.com/blog/news/today-daily-briefing), Slack's [MCP server docs](https://docs.slack.dev/ai/slack-mcp-server), the [claude.ai Slack connector docs](https://claude.com/docs/connectors/slack), and [Nolario](https://nolario.com) with its [privacy policy](https://nolario.com/privacy).
+
 ## Requirements
 
 - Claude Code signed in with a claude.ai account, with Slack connected through the claude.ai Slack connector (Settings, Connectors) or the official Slack plugin `slack@claude-plugins-official`. Connect Atlassian on claude.ai too if you want the Jira features. Apart from the Slack plugin, the board uses only claude.ai connectors, never a local MCP server.
@@ -65,6 +81,7 @@ To use Jira, set `jira_site` (for example `yourteam.atlassian.net`) and `jira_pr
 - [Settings](docs/settings.md): every option with its default.
 - [How it works](docs/how-it-works.md): what runs where, what Claude is asked, what is stored, and the security model.
 - [Contributing](CONTRIBUTING.md): set up, checks and code style.
+- [Security](SECURITY.md): what to report and how to report it privately.
 
 ## License
 
